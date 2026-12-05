@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   node_count.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ahmel-bo <ahmel-bo@student.42.fr>          +#+  +:+       +#+        */
+/*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 17:55:23 by ahmel-bo          #+#    #+#             */
-/*   Updated: 2026/12/02 17:56:08 by ahmel-bo         ###   ########.fr       */
+/*   Updated: 2026/12/04 21:27:18 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@ int	node_count(t_list *stack_a)
 {
 	int	len;
 
+	if (!stack_a)
+		return (0);
 	len = 0;
 	while (stack_a != NULL)
 	{

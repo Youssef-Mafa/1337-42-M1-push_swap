@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   disorder.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ahmel-bo <ahmel-bo@student.42.fr>          +#+  +:+       +#+        */
+/*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 23:09:26 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/02 17:26:01 by ahmel-bo         ###   ########.fr       */
+/*   Updated: 2026/12/04 21:38:09 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ int	disorder(t_list *stack)
 	int		total_pairs;
 	t_list	*asec;
 
+	if (stack->next == NULL)
+		return (0);
 	mistakes = 0;
 	total_pairs = 0;
 	while (stack != NULL)

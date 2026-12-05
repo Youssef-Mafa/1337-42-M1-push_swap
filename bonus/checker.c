@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 15:18:14 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/04 18:20:51 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/04 21:18:27 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ int	checker_help(t_list **stack_a, t_list **stack_b, char *line)
 	else
 		return (0);
 }
-void	checker(t_list *stack_a, t_list *stack_b)
+void	checker(t_list **stack_a, t_list **stack_b)
 {
 	char	*line;
 
@@ -48,7 +48,7 @@ void	checker(t_list *stack_a, t_list *stack_b)
 		line = get_next_line(0);
 		if (line == NULL)
 			break ;
-		if (checker_help(&stack_a, &stack_b, line) == 0)
+		if (checker_help(stack_a, stack_b, line) == 0)
 		{
 			get_next_line(-1);
 			free(line);
@@ -56,7 +56,7 @@ void	checker(t_list *stack_a, t_list *stack_b)
 			return ;
 		}
 	}
-	if (node_count(stack_b) == 0 && disorder(stack_a) == 0)
+	if (node_count(*stack_b) == 0 && disorder(*stack_a) == 0)
 	{
 		free(line);
 		write(1, "OK\n", 3);
@@ -73,12 +73,13 @@ int	main(int ac, char **av)
 	t_list	*stack_a;
 	t_list	*stack_b;
 
-	if (ac <= 2)
+	if (ac < 2)
 		return (0);
 	stack_a = make_stack(ac, av);
 	if (!stack_a)
 		return (0);
 	stack_b = NULL;
-	checker(stack_a, stack_b);
+	checker(&stack_a, &stack_b);
 	ft_free_stack(&stack_a);
+	ft_free_stack(&stack_b);
 }
