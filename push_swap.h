@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 15:15:13 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 17:09:43 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:34:57 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,12 +66,13 @@ void	rrot_n(t_list **stack, int n, int s, t_bench *ben);
 void	benchmark(t_bench *ben);
 int		check_flages(char *s1, char *s2);
 t_list	*make_stack(int ac, char **av);
-int	node_count(t_list *stack_a);
+int		node_count(t_list *stack_a);
 
 // stack_tools
 t_list	*last_node(t_list *h);
 void	ft_free_stack(t_list **head);
 void	ft_free_ar(char **s);
+int		ft_check_dup(t_list *stack);
 long	ft_atoi(const char *nptr);
 char	**ft_ar(int ac, char **av);
 int		ft_strlen(const char *s);

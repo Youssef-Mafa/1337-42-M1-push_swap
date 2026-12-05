@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 22:53:51 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 17:53:47 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:34:37 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,6 @@ t_list	*ft_new_node(int va)
 	t -> next = NULL;
 	return (t);
 }
-
 
 int	ft_add_back(t_list **stack, int va)
 {
@@ -87,25 +86,6 @@ void	ft_rank(t_list *stack)
 	}
 }
 
-int	ft_check_dup(t_list *stack)
-{
-	t_list	*tmp;
-
-	while (stack->next != NULL)
-	{
-		tmp = stack->next;
-		while (tmp != NULL)
-		{
-			if (tmp->value == stack->value)
-				return (1);
-
-			tmp = tmp->next;
-		}
-		stack = stack->next;
-	}
-	return (0);
-}
-
 t_list	*make_stack(int ac, char **av)
 {
 	char	**ar;
@@ -114,7 +94,7 @@ t_list	*make_stack(int ac, char **av)
 	stack = NULL;
 	ar = ft_ar(ac, av);
 	if (!ar || !ar[0])
-		return (free(ar), write(2, "Error\n", 6),NULL);
+		return (free(ar), write(2, "Error\n", 6), NULL);
 	if (!new_stack(&stack, ar))
 	{
 		ft_free_ar(ar);

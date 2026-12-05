@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ahmel-bo <ahmel-bo@student.42.fr>          +#+  +:+       +#+        */
+/*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 18:55:45 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/02 15:59:11 by ahmel-bo         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:22:10 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	push(t_list **dst, t_list **src, int s, t_bench *ben)
 {
 	t_list		*tem;
 	t_list		*save;
-	
+
 	if (!*src)
 		return ;
 	tem = (*src);

@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:59:38 by ahmel-bo          #+#    #+#             */
-/*   Updated: 2026/12/04 18:20:58 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:21:54 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,7 @@ static char	*get_help(int fd, char *buf)
 	static char	*stash;
 	char		*rest;
 	ssize_t		ret;
+
 	if (fd < 0)
 		return (free (buf), free (stash), stash = NULL, NULL);
 	while (1)

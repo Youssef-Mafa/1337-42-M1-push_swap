@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 21:08:34 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 17:08:16 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:18:08 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,17 +54,6 @@ int	skip_ac(int ac, int f)
 	return (ac);
 }
 
-//####################################
-
-// static void	print_stack(t_list *head)
-// {
-// 	while (head != NULL)
-// 	{
-// 		printf("%d\n", head->value);
-// 		head =  head ->next;
-// 	}
-// }
-
 int	main(int ac, char **av)
 {
 	t_list	*a;
@@ -87,8 +76,6 @@ int	main(int ac, char **av)
 	n = node_count(a);
 	ben = make_bench(a, f);
 	algo(&a, &b, n, ben);
-	// print_stack(a);
-	// print_stack(b);
 	benchmark(ben);
 	ft_free_stack(&a);
 	free(ben);

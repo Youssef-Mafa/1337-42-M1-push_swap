@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ahmel-bo <ahmel-bo@student.42.fr>          +#+  +:+       +#+        */
+/*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 15:11:19 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/02 17:54:34 by ahmel-bo         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:20:44 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 
 static void	rot_stack_a(t_list **stack_a, int p, t_bench *ben)
 {
-
 	int	s;
 
 	s = node_count(*stack_a);
@@ -52,7 +51,7 @@ void	simple(t_list **stack_a, t_list **stack_b, int n, t_bench *ben)
 	int		p;
 	t_list	*s;
 	t_list	*min;
-	
+
 	while ((*stack_a)->next != NULL)
 	{
 		s = (*stack_a)->next;

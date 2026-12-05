@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   r_rotate.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ahmel-bo <ahmel-bo@student.42.fr>          +#+  +:+       +#+        */
+/*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 15:02:52 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/02 15:48:06 by ahmel-bo         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:22:20 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ void	r_rotate(t_list **stack, int s, t_bench *ben)
 	t_list		*save_last;
 	t_list		*bef_last;
 	t_list		*first;
-	
+
 	if (!*stack || (*stack)->next == NULL)
 		return ;
 	save_last = last_node(*stack);

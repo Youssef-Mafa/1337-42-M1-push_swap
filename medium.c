@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 16:21:42 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/03 14:53:18 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:19:21 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,6 @@ static int	ft_root(int n)
 
 static void	rot_stack_b(t_list **stack_b, int p, t_bench *ben)
 {
-
 	int	s;
 
 	s = node_count(*stack_b);
@@ -100,4 +99,3 @@ void	medium(t_list **stack_a, t_list **stack_b, int n, t_bench *ben)
 	}
 	push_to_a(stack_b, stack_a, ben);
 }
-

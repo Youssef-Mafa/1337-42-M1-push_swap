@@ -6,7 +6,7 @@
 #    By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/24 14:44:20 by yomafama          #+#    #+#              #
-#    Updated: 2026/12/04 15:51:49 by yomafama         ###   ########.fr        #
+#    Updated: 2026/12/05 23:37:21 by yomafama         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -24,7 +24,7 @@ HEADER	=	push_swap.h
 SRCS	=	ft_printf/ft_printf.c ft_printf/ft_putchr.c ft_printf/ft_putstr.c \
 			ft_printf/ft_putnbr.c ft_printf/ft_putunsignedn.c \
 			stack_tools/ft_ar.c stack_tools/ft_atoi.c stack_tools/ft_split.c \
-			stack_tools/ft_strcmp.c stack_tools/ft_strjoin.c \
+			stack_tools/ft_strcmp.c stack_tools/ft_strjoin.c stack_tools/ft_check_dup.c \
 			stack_tools/ft_strlen.c stack_tools/ft_free_ar.c \
 			stack_tools/ft_free_stack.c stack_tools/last_node.c \
 			tools/make_stack.c tools/benchmark.c tools/check_flages.c tools/node_count.c\
@@ -37,7 +37,7 @@ SRCS	=	ft_printf/ft_printf.c ft_printf/ft_putchr.c ft_printf/ft_putstr.c \
 			push_swap.c
 
 SRCS_BONUS	=	stack_tools/ft_ar.c stack_tools/ft_atoi.c stack_tools/ft_split.c \
-				stack_tools/ft_strcmp.c stack_tools/ft_strjoin.c \
+				stack_tools/ft_strcmp.c stack_tools/ft_strjoin.c stack_tools/ft_check_dup.c \
 				stack_tools/ft_strlen.c stack_tools/ft_free_ar.c \
 				stack_tools/ft_free_stack.c stack_tools/last_node.c \
 				bonus/push_chek.c bonus/r_rotate_chek.c bonus/rotate_chek.c bonus/swap_chek.c \

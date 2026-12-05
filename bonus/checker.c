@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 15:18:14 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/04 21:18:27 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:21:11 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,6 +39,7 @@ int	checker_help(t_list **stack_a, t_list **stack_b, char *line)
 	else
 		return (0);
 }
+
 void	checker(t_list **stack_a, t_list **stack_b)
 {
 	char	*line;
