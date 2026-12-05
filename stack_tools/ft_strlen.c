@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 22:34:58 by yomafama          #+#    #+#             */
-/*   Updated: 2026/11/24 14:49:40 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 17:09:22 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	ft_strlen(char *s)
+int	ft_strlen(const char *s)
 {
 	int	g;
 

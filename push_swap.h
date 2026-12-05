@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 15:15:13 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/04 15:44:25 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 17:09:43 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,7 +74,7 @@ void	ft_free_stack(t_list **head);
 void	ft_free_ar(char **s);
 long	ft_atoi(const char *nptr);
 char	**ft_ar(int ac, char **av);
-int		ft_strlen(char *s);
+int		ft_strlen(const char *s);
 int		ft_strcmp(char *s1, char *s2);
 char	*ft_strjoin(char *s1, char *s2);
 char	**ft_split(char const *s, char c);

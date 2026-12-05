@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 15:41:37 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/04 16:36:31 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/05 17:50:50 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,11 +27,11 @@ void	benchmark(t_bench *ben)
 {
 	if (ben->stra >= 10)
 	{
-		if (((ben->dis) / 100) > 10)
+		if (((ben->dis) / 100) >= 10)
 			ft_printf("[bench] disorder:  %d.", (ben->dis) / 100);
 		else
 			ft_printf("[bench] disorder:  0%d.", (ben->dis) / 100);
-		if (((ben->dis) % 100) > 10)
+		if (((ben->dis) % 100) >= 10)
 			ft_printf("%d%%\n", (ben->dis) % 100);
 		else
 			ft_printf("0%d%%\n", (ben->dis) % 100);

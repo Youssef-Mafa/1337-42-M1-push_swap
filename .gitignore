@@ -1,0 +1,7 @@
+ps/
+*.o
+*.csv
+*.json
+*.txt
+push_swap_tester
+

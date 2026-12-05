@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   make_stack.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ahmel-bo <ahmel-bo@student.42.fr>          +#+  +:+       +#+        */
+/*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 22:53:51 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/02 15:32:37 by ahmel-bo         ###   ########.fr       */
+/*   Updated: 2026/12/05 17:53:47 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,6 +87,25 @@ void	ft_rank(t_list *stack)
 	}
 }
 
+int	ft_check_dup(t_list *stack)
+{
+	t_list	*tmp;
+
+	while (stack->next != NULL)
+	{
+		tmp = stack->next;
+		while (tmp != NULL)
+		{
+			if (tmp->value == stack->value)
+				return (1);
+
+			tmp = tmp->next;
+		}
+		stack = stack->next;
+	}
+	return (0);
+}
+
 t_list	*make_stack(int ac, char **av)
 {
 	char	**ar;
@@ -94,12 +113,18 @@ t_list	*make_stack(int ac, char **av)
 
 	stack = NULL;
 	ar = ft_ar(ac, av);
-	if (!ar)
-		return (0);
+	if (!ar || !ar[0])
+		return (free(ar), write(2, "Error\n", 6),NULL);
 	if (!new_stack(&stack, ar))
 	{
 		ft_free_ar(ar);
 		return (NULL);
+	}
+	if (ft_check_dup(stack))
+	{
+		ft_free_ar(ar);
+		ft_free_stack(&stack);
+		return (write(2, "Error\n", 6), NULL);
 	}
 	ft_rank(stack);
 	ft_free_ar(ar);
