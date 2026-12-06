@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 22:53:51 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 23:34:37 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 14:45:17 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-t_list	*ft_new_node(int va)
+static t_list	*ft_new_node(int va)
 {
 	t_list		*t;
 
@@ -24,7 +24,7 @@ t_list	*ft_new_node(int va)
 	return (t);
 }
 
-int	ft_add_back(t_list **stack, int va)
+static int	ft_add_back(t_list **stack, int va)
 {
 	t_list	*new_node;
 	t_list	*last;
@@ -42,7 +42,7 @@ int	ft_add_back(t_list **stack, int va)
 	return (1);
 }
 
-int	new_stack(t_list **stack, char **ar)
+static int	new_stack(t_list **stack, char **ar)
 {
 	int		i;
 	long	va;
@@ -51,7 +51,7 @@ int	new_stack(t_list **stack, char **ar)
 	while (ar[i])
 	{
 		va = ft_atoi(ar[i]);
-		if (va > 2147483647 || va < -2147483648)
+		if (va > 2147483647)
 		{
 			ft_free_stack(stack);
 			write(2, "Error\n", 6);
@@ -64,7 +64,7 @@ int	new_stack(t_list **stack, char **ar)
 	return (1);
 }
 
-void	ft_rank(t_list *stack)
+static void	ft_rank(t_list *stack)
 {
 	t_list	*tem;
 	t_list	*first;

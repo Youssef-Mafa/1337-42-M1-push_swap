@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 13:40:05 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 23:22:50 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 14:56:20 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,8 +26,6 @@ char	**ft_ar(int ac, char **av)
 			return (NULL);
 		p = ft_strjoin(p, av[g]);
 		p = ft_strjoin(p, " ");
-		if (ft_strcmp(p, "Error") == 0)
-			return (write(2, "Error\n", 6), NULL);
 		g++;
 	}
 	ar = ft_split(p, ' ');

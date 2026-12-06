@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 15:18:14 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 23:21:11 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:06:25 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	checker_help(t_list **stack_a, t_list **stack_b, char *line)
+static int	checker_help(t_list **stack_a, t_list **stack_b, char *line)
 {
 	if (ft_strcmp(line, "sa\n") == 0)
 		return (free (line), swap_chek(stack_a), 1);
@@ -40,7 +40,7 @@ int	checker_help(t_list **stack_a, t_list **stack_b, char *line)
 		return (0);
 }
 
-void	checker(t_list **stack_a, t_list **stack_b)
+static void	checker(t_list **stack_a, t_list **stack_b)
 {
 	char	*line;
 

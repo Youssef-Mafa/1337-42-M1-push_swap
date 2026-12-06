@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 15:41:37 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 17:50:50 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:04:01 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-void	print_ada(t_bench *ben)
+static void	print_ada(t_bench *ben)
 {
 	ft_printf("[bench] strategy:  adaptive / ");
 	if (ben->dis <= 2000)

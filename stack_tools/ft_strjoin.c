@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 22:34:45 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 23:30:41 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 14:41:18 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-size_t	ft_strlcpy(char *dst, const char *src, size_t size)
+static size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
 	size_t	i;
 	size_t	sl;

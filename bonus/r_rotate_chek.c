@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 15:02:52 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/04 15:18:28 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:06:55 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-t_list	*bef_last_node(t_list *stack, t_list *last)
+static t_list	*bef_last_node(t_list *stack, t_list *last)
 {
 	while (stack->next != last)
 	{

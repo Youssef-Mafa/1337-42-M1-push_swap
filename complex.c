@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 19:05:44 by yomafama          #+#    #+#             */
-/*   Updated: 2026/11/30 22:11:07 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:38:50 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	max_loops(int n)
+static int	max_loops(int n)
 {
 	int	i;
 
@@ -35,7 +35,7 @@ void	complex(t_list **a, t_list **b, int n, t_bench *ben)
 		j = 0;
 		while (j < n)
 		{
-			if ((*a)->rank >> i & 1)
+			if (((*a)->rank >> i & 1) == 1)
 				rotate(a, 1, ben);
 			else
 				push(b, a, 2, ben);

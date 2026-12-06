@@ -6,7 +6,7 @@
 #    By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/24 14:44:20 by yomafama          #+#    #+#              #
-#    Updated: 2026/12/05 23:37:21 by yomafama         ###   ########.fr        #
+#    Updated: 2026/12/06 15:46:25 by yomafama         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -42,6 +42,7 @@ SRCS_BONUS	=	stack_tools/ft_ar.c stack_tools/ft_atoi.c stack_tools/ft_split.c \
 				stack_tools/ft_free_stack.c stack_tools/last_node.c \
 				bonus/push_chek.c bonus/r_rotate_chek.c bonus/rotate_chek.c bonus/swap_chek.c \
 				bonus/get_next_line.c bonus/get_next_line_utils.c \
+				bonus/ft_strchr.c bonus/ft_substr.c \
 				algo_tools/disorder.c tools/node_count.c tools/make_stack.c \
 				bonus/checker.c
 

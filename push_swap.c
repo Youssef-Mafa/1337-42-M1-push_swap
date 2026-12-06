@@ -6,13 +6,13 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 21:08:34 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 23:18:08 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 14:38:58 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-t_bench	*make_bench(t_list *a, int f)
+static t_bench	*make_bench(t_list *a, int f)
 {
 	t_bench	*ben;
 	int		d;
@@ -36,7 +36,7 @@ t_bench	*make_bench(t_list *a, int f)
 	return (ben);
 }
 
-char	**skip_av(char **av, int f)
+static char	**skip_av(char **av, int f)
 {
 	if (f > 10)
 		av = &av[2];
@@ -45,7 +45,7 @@ char	**skip_av(char **av, int f)
 	return (av);
 }
 
-int	skip_ac(int ac, int f)
+static int	skip_ac(int ac, int f)
 {
 	if (f > 10)
 		ac = ac - 2;

@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 16:21:42 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 23:19:21 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:04:37 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ static void	rot_stack_b(t_list **stack_b, int p, t_bench *ben)
 	}
 }
 
-void	push_to_a(t_list **stack_b, t_list **stack_a, t_bench *ben)
+static void	push_to_a(t_list **stack_b, t_list **stack_a, t_bench *ben)
 {
 	int		g;
 	int		p;
