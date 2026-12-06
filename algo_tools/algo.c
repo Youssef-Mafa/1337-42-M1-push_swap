@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:58:33 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/06 18:22:14 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/06 21:23:32 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,8 +52,8 @@ static void	three(t_list **a, t_bench *ben)
 
 static void	simple_medium_complex(t_list **a, t_list **b, int n, t_bench *ben)
 {
-	int	r;
-	int	i;
+	int		r;
+	int		i;
 	t_list	*tmp;
 
 	r = 0;
@@ -74,7 +74,7 @@ static void	simple_medium_complex(t_list **a, t_list **b, int n, t_bench *ben)
 		three(a, ben);
 	if (n == 2 && (*a)->rank > (*a)->next->rank)
 		swap(a, 1, ben);
-	while(*b != NULL)
+	while (*b != NULL)
 		push(a, b, 1, ben);
 }
 
