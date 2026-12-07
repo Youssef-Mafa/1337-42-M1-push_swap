@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 15:15:13 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/05 23:34:57 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/07 15:40:49 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,8 +59,6 @@ void	r_rotate(t_list **stack, int s, t_bench *ben);
 //algo_tools
 void	algo(t_list **stack_a, t_list **stack_b, int n, t_bench *ben);
 int		disorder(t_list *stack);
-void	rot_n(t_list **stack, int n, int s, t_bench *ben);
-void	rrot_n(t_list **stack, int n, int s, t_bench *ben);
 
 //tools
 void	benchmark(t_bench *ben);
