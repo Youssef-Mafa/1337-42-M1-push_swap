@@ -152,6 +152,7 @@ ARG="4 6 3 8 2"
 * https://www.geeksforgeeks.org/dsa/analysis-algorithms-big-o-analysis
 * https://www.youtube.com/watch?v=RfXt_qHDEPw&t=1s
 * https://web.mit.edu/16.070/www/lecture/big_o.pdf
+* https://www.youtube.com/watch?v=BGeOwlIGRGI
 
 ## Use of AI
 
