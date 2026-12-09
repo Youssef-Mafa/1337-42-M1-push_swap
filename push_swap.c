@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 21:08:34 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/08 13:20:51 by yomafama         ###   ########.fr       */
+/*   Created: 2026/12/09 20:05:09 by yomafama          #+#    #+#             */
+/*   Updated: 2026/12/09 20:05:35 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ static t_bench	*make_bench(t_list *a, int f)
 
 	d = disorder(a);
 	ben = malloc(sizeof(t_bench));
+	if (!ben)
+		return (NULL);
 	ben->dis = d;
 	ben->stra = f;
 	ben->total = 0;
@@ -75,6 +77,8 @@ int	main(int ac, char **av)
 	b = NULL;
 	n = node_count(a);
 	ben = make_bench(a, f);
+	if (!ben)
+		return (ft_free_stack(&a), 1);
 	algo(&a, &b, n, ben);
 	benchmark(ben);
 	ft_free_stack(&a);
