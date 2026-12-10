@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 20:06:22 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/09 20:06:23 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/10 13:13:40 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,9 +15,9 @@
 static void	print_ada(t_bench *ben)
 {
 	ft_printf("[bench] strategy:  adaptive / ");
-	if (ben->dis <= 2000)
+	if (ben->dis < 2000)
 		ft_printf("O(n^2)\n");
-	else if (ben->dis <= 5000)
+	else if (ben->dis < 5000)
 		ft_printf("O(n√n)\n");
 	else if (ben->dis <= 10000)
 		ft_printf("O(n log n)\n");

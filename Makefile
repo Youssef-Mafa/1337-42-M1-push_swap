@@ -6,7 +6,7 @@
 #    By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/24 14:44:20 by yomafama          #+#    #+#              #
-#    Updated: 2026/12/07 15:42:07 by yomafama         ###   ########.fr        #
+#    Updated: 2026/12/10 13:19:33 by yomafama         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -15,7 +15,7 @@ NAME	=	push_swap
 NAME_BONUS	=	checker
 
 CC		=	cc
-CFLAGS	=	-Wall -Wextra -Werror -I. -g
+CFLAGS	=	-Wall -Wextra -Werror
 
 RM		=	rm -f
 
@@ -27,7 +27,7 @@ SRCS	=	ft_printf/ft_printf.c ft_printf/ft_putchr.c ft_printf/ft_putstr.c \
 			stack_tools/ft_strcmp.c stack_tools/ft_strjoin.c stack_tools/ft_check_dup.c \
 			stack_tools/ft_strlen.c stack_tools/ft_free_ar.c \
 			stack_tools/ft_free_stack.c stack_tools/last_node.c \
-			tools/make_stack.c tools/benchmark.c tools/check_flages.c tools/node_count.c\
+			tools/make_stack.c tools/benchmark.c tools/check_flags.c tools/node_count.c\
 			rules/swap.c rules/push.c rules/rotate.c rules/r_rotate.c \
 			algo_tools/algo.c  algo_tools/disorder.c \
 			simple.c \

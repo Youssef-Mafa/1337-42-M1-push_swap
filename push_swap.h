@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/20 15:15:13 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/08 13:30:52 by yomafama         ###   ########.fr       */
+/*   Created: 2026/12/09 20:43:00 by ahmel-bo          #+#    #+#             */
+/*   Updated: 2026/12/10 13:18:48 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,7 +62,7 @@ int		disorder(t_list *stack);
 
 //tools
 void	benchmark(t_bench *ben);
-int		check_flages(char *s1, char *s2);
+int		check_flags(char *s1, char *s2);
 t_list	*make_stack(int ac, char **av);
 int		node_count(t_list *stack_a);
 

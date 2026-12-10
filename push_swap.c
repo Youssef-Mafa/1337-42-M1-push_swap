@@ -6,7 +6,7 @@
 /*   By: yomafama <yomafama@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 20:05:09 by yomafama          #+#    #+#             */
-/*   Updated: 2026/12/09 20:05:35 by yomafama         ###   ########.fr       */
+/*   Updated: 2026/12/10 13:18:41 by yomafama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ int	main(int ac, char **av)
 
 	if (ac < 2)
 		return (0);
-	f = check_flages(av[1], av[2]);
+	f = check_flags(av[1], av[2]);
 	av = skip_av(av, f);
 	ac = skip_ac(ac, f);
 	if (ac < 2)

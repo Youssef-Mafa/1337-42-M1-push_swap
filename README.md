@@ -140,7 +140,7 @@ ARG="4 6 3 8 2"
 │  └─ last_node.c
 └─ tools/
    ├─ benchmark.c
-   ├─ check_flages.c
+   ├─ check_flags.c
    ├─ make_stack.c
    └─ node_count.c
 
@@ -195,7 +195,7 @@ Computes the **disorder** of the input, which is the percentage of pairs that ar
 - Medium "chunk based sort"
 - push_swap.c
 - rules: swap.c rotate.c
-- tools: benchmark.c check_flage.c
+- tools: benchmark.c check_flags.c
 - make_stack.c
 - stack_tools: ft_ar.c ft_atoi.c ft_free_ar.c ft_split.c ft_strjoin.c ft_check_dup.c
 - algo_tools: algo.c
@@ -207,7 +207,6 @@ Computes the **disorder** of the input, which is the percentage of pairs that ar
 - Simple "min/max extraction methods"
 - Medium "chunk based sort"
 - push_swap.h
-- push
 - rules: push.c r_rotate.c
 - tools: node_count.c
 - make_stack.c
